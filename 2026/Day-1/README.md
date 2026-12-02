@@ -1,0 +1,3 @@
+# AOC 2026 - Day 1
+
+## Dusty Shed
