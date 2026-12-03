@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title description">
+  <title id="title">Day 1 — Dusty Shed</title>
+  <desc id="description">A Christmas train waits beside six stacks of labeled crates. The example counts are 57 with six crates, 43 with five, 76 with four, 78 with three, 45 with two, and 55 with one. Amber highlights the three most common IDs, then blue highlights the three least common.</desc>
+  <defs>
+    <filter id="feather" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <mask id="edge" maskUnits="userSpaceOnUse" x="0" y="0" width="1040" height="480">
+      <rect x="45" y="44" width="950" height="392" rx="66" fill="white" filter="url(#feather)"/>
+    </mask>
+    <pattern id="planks" width="184" height="54" patternUnits="userSpaceOnUse">
+      <rect width="184" height="54" fill="#68544d"/>
+      <path d="M0 27h184v27H0Z" fill="#725b50"/>
+      <path d="M0 0h184v2H0Zm0 27h184v2H0Zm61 2h2v25h-2ZM133 2h2v25h-2Z" fill="#50443f"/>
+      <path d="M13 10h45v1H13zm66 7h31v1H79zm69-8h19v1h-19zM22 37h22v1H22zm48 7h44v1H70zm63-8h39v1h-39Z" fill="#967969" opacity=".36"/>
+    </pattern>
+    <pattern id="sleepers" x="153" width="116" height="27" patternUnits="userSpaceOnUse">
+      <path d="M6 6h104v13H6Z" fill="#403936"/>
+      <path d="M8 7h100v3H8Z" fill="#735446"/>
+      <path d="M24 9h6v5h-6zm62 0h6v5h-6Z" fill="#a39b8a"/>
+    </pattern>
+    <radialGradient id="room-shadow" cx="52%" cy="48%" r="68%">
+      <stop offset=".32" stop-color="#2e272a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2e272a" stop-opacity=".65"/>
+    </radialGradient>
+    <linearGradient id="door-light" x1="1" y1="1" x2="0" y2="0">
+      <stop stop-color="#f8c77d" stop-opacity=".49"/>
+      <stop offset="1" stop-color="#f8c77d" stop-opacity="0"/>
+    </linearGradient>
+    <g id="crate" shape-rendering="crispEdges">
+      <path d="M-34-18h68v3h4v25h-4v7h-68v-7h-4v-25h4Z" fill="#4f342b"/>
+      <path d="M-33-15h66v18h-66Z" fill="#ba8756"/>
+      <path d="M-33 3h66v10h-66Z" fill="#875b42"/>
+      <path d="M-30-13h60v3h-60zm0 13h60v2h-60Z" fill="#d6a272"/>
+      <path d="M-31-14h5v27h-5zm57 0h5v27h-5zM-17 5h34v2h-34Z" fill="#6d4635"/>
+      <path d="M-24-8h47v2h-47zm5 5h34v1h-34Z" fill="#986441"/>
+      <path d="M-30-11h2v2h-2zm58 0h2v2h-2zM-30 8h2v2h-2zm58 0h2v2h-2Z" fill="#e3b882"/>
+    </g>
+    <g id="label">
+      <path d="M-32-14h64v3h4v23h-4v4h-64v-4h-4v-23h4Z" fill="#3f3433"/>
+      <path d="M-31-11h62v23h-62Z" fill="#d3b38d"/>
+      <path d="M-27-7h3v3h-3zm51 0h3v3h-3zM-27 5h3v3h-3zm51 0h3v3h-3Z" fill="#8f6f58"/>
+    </g>
+    <g id="corner-marks" fill="none">
+      <path d="M-42-15h-7v8M42-15h7v8M-49 8v8h7M49 8v8h-7" stroke="#332b2c" stroke-width="5"/>
+      <path d="M-42-15h-7v8M42-15h7v8M-49 8v8h7M49 8v8h-7" stroke="currentColor" stroke-width="2.5"/>
+    </g>
+    <style>
+      .inventory { font: bold 18px ui-monospace, monospace; text-anchor: middle; fill: #362b28; }
+      .most { color: #ffd18a; animation: amber 10s ease-in-out infinite; }
+      .least { color: #b9e7ef; animation: blue 10s ease-in-out infinite; }
+      .dust { animation: dust 8s ease-in-out infinite alternate; }
+      .dust-late { animation-delay: -4s; }
+      @keyframes amber {
+        0%, 42%, 100% { opacity: .94; }
+        54%, 87% { opacity: .08; }
+      }
+      @keyframes blue {
+        0%, 42%, 100% { opacity: .08; }
+        54%, 87% { opacity: .94; }
+      }
+      @keyframes dust {
+        to { transform: translate(-25px, -15px); opacity: .28; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .most, .least, .dust { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g mask="url(#edge)">
+    <rect width="1040" height="480" fill="url(#planks)"/>
+    <rect width="1040" height="480" fill="url(#room-shadow)"/>
+    <path d="M62 61h917v30H62ZM62 393h752v19H62Zm868 0h54v19h-54Z" fill="#423739"/>
+    <path d="M79 62h886v5H79Zm0 332h732v4H79Zm853 0h45v4h-45Z" fill="#92745a" opacity=".55"/>
+    <path d="M68 92v302m904-302v302" stroke="#4b3d3d" stroke-width="14"/>
+    <path d="M842 409h85l-35-237-211 39Z" fill="url(#door-light)"/>
+    <path d="M814 393h20v23h-20zm106 0h15v23h-15Z" fill="#3c3134"/>
+    <path d="M835 402h85v6h-85Z" fill="#d4a46b" opacity=".7"/>
+
+    <g fill="none" stroke="#b9a49a" stroke-opacity=".43" stroke-width="1.2">
+      <path d="M80 93h63m-63 0v65m0-65 47 48m-47-48 61 24m-61-24 22 63m-22-47 11-2 10-4 3-10m-24 32 18-4 15-7 7-21m-40 48 23-5 22-10 11-33"/>
+      <path d="M967 96h-64m64 0v57m0-57-46 43m46-43-62 24m62-24-22 53m22-40-10-2-12-4-4-7m26 27-17-3-17-7-10-17m44 41-21-3-20-10-16-28"/>
+    </g>
+
+    <g shape-rendering="crispEdges">
+      <rect x="153" width="116" height="480" fill="#3f3b39"/>
+      <rect x="153" width="116" height="480" fill="url(#sleepers)"/>
+      <path d="M177 0h9v480h-9Zm59 0h9v480h-9Z" fill="#49474a"/>
+      <path d="M178 0h4v480h-4Zm59 0h4v480h-4Z" fill="#b3aa94"/>
+      <path d="M189 97h44v256h-44Z" fill="#262b2a" opacity=".65"/>
+      <g transform="translate(211 170)">
+        <path d="M-31-73h62v7h9v10h8v129h-8v12h-80V73h-8V-56h8v-10h9Z" fill="#292932"/>
+        <path d="M-29-69h58v7h10v12h5v81h-88v-81h5v-12h10Z" fill="#295749"/>
+        <path d="M-27-64h54v7h9v12h4v5h-80v-5h4v-12h9Z" fill="#4c7d62"/>
+        <path d="M-36-53h8v84h-8Zm64 0h8v84h-8Z" fill="#213f39"/>
+        <path d="M-24-47h48v77h-48Z" fill="#33725d"/>
+        <path d="M-23-45h5v72h-5Zm-2 11h50v5h-50Zm0 36h50v6h-50Z" fill="#89a36f"/>
+        <path d="M-11-43h22v23h-22Z" fill="#243638"/>
+        <path d="M-7-39H7v12H-7Z" fill="#586762"/>
+        <path d="M-12-72h24v8h-24Z" fill="#be8c50"/>
+        <path d="M-7-70H7v4H-7Z" fill="#fbdfa4"/>
+        <path d="M-44 30h88v42h-7v9h-74v-9h-7Z" fill="#772f35"/>
+        <path d="M-39 30h78v34h-78Z" fill="#ac5953"/>
+        <path d="M-39 33h78v5h-78Zm4 21h70v4h-70Z" fill="#d58c6f"/>
+        <path d="M-27 41h20v9h-20Zm34 0h20v9H7Z" fill="#334b52"/>
+        <path d="M-23 42h11v3h-11Zm34 0h11v3H11Z" fill="#a8c4b5"/>
+      </g>
+      <g transform="translate(211 319)">
+        <path d="M-11-72h22v15h-22Z" fill="#4b4c49"/>
+        <path d="M-39-53h78v7h8v83h-8v8h-78v-8h-8v-83h8Z" fill="#303134"/>
+        <path d="M-40-47h80v84h-80Z" fill="#753c39"/>
+        <path d="M-33-40h66v70h-66Z" fill="#b68155"/>
+        <path d="M-27-36h5v62h-5Zm24 0h5v62h-5Zm24 0h5v62h-5Z" fill="#8f5b49"/>
+        <path d="M-39-46h78v5h-78Zm0 76h78v6h-78Z" fill="#d49665"/>
+      </g>
+    </g>
+
+    <path d="M313 161h613v203H313Z" fill="#51443f" opacity=".32"/>
+    <path d="M318 169h602v188H318Z" fill="none" stroke="#bb9a75" stroke-opacity=".34" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M328 325h582" stroke="#322e30" stroke-opacity=".5" stroke-width="2"/>
+
+    <g data-id="57" transform="translate(371 307)">
+      <use href="#crate"/>
+      <use href="#crate" x="-1" y="-18"/>
+      <use href="#crate" x="1" y="-36"/>
+      <use href="#crate" x="-1" y="-54"/>
+      <use href="#crate" x="1" y="-72"/>
+      <use href="#crate" y="-90"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">57</text>
+      <g class="most" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-109h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+    <g data-id="43" transform="translate(470 307)">
+      <use href="#crate"/>
+      <use href="#crate" x="1" y="-18"/>
+      <use href="#crate" x="-1" y="-36"/>
+      <use href="#crate" x="1" y="-54"/>
+      <use href="#crate" y="-72"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">43</text>
+      <g class="most" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-91h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+    <g data-id="76" transform="translate(569 307)">
+      <use href="#crate"/>
+      <use href="#crate" x="-1" y="-18"/>
+      <use href="#crate" x="1" y="-36"/>
+      <use href="#crate" y="-54"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">76</text>
+      <g class="most" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-73h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+    <g data-id="78" transform="translate(668 307)">
+      <use href="#crate"/>
+      <use href="#crate" x="1" y="-18"/>
+      <use href="#crate" y="-36"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">78</text>
+      <g class="least" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-55h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+    <g data-id="45" transform="translate(767 307)">
+      <use href="#crate"/>
+      <use href="#crate" y="-18"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">45</text>
+      <g class="least" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-37h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+    <g data-id="55" transform="translate(866 307)">
+      <use href="#crate"/>
+      <use href="#label" y="38"/>
+      <text class="inventory" y="44">55</text>
+      <g class="least" opacity=".9">
+        <use href="#corner-marks" y="38"/>
+        <path d="M-25-19h50" stroke="currentColor" stroke-width="2"/>
+      </g>
+    </g>
+
+    <g fill="#f4cf9b">
+      <g class="dust" opacity=".65">
+        <rect x="874" y="366" width="2" height="3"/>
+        <rect x="893" y="382" width="3" height="2"/>
+        <rect x="852" y="376" width="2" height="2"/>
+        <rect x="914" y="322" width="2" height="2"/>
+        <rect x="858" y="266" width="3" height="2"/>
+      </g>
+      <g class="dust dust-late" opacity=".48">
+        <rect x="875" y="281" width="3" height="2"/>
+        <rect x="905" y="349" width="2" height="2"/>
+        <rect x="829" y="284" width="2" height="2"/>
+        <rect x="826" y="369" width="2" height="2"/>
+        <rect x="895" y="246" width="2" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title description">
+  <title id="title">Day 3 woodland</title>
+  <desc id="description">Sixteen trees sway in a grassy five-by-five grid surrounded by a pixel-art fence. Four dark green trees mark the corners of the highlighted square. The rows are #.###, .##.#, ##.##, .#.#., and .##.#.</desc>
+  <defs>
+    <filter id="feather" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <mask id="edge" maskUnits="userSpaceOnUse" x="0" y="0" width="1040" height="480">
+      <rect x="45" y="44" width="950" height="392" rx="66" fill="white" filter="url(#feather)"/>
+    </mask>
+    <pattern id="grass-tile" width="144" height="112" patternUnits="userSpaceOnUse">
+      <rect width="144" height="112" fill="#80cfa9"/>
+      <g fill="#56b590" shape-rendering="crispEdges">
+        <path d="M12 12h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3zM95 20h4v5h-4zm7 5h3v3h-3zm7-8h3v6h-3zM48 55h3v5h-3zm6 5h3v3h-3zm5-9h3v7h-3zM119 75h3v6h-3zm6 5h3v3h-3zm5-7h3v5h-3zM19 94h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3z"/>
+      </g>
+      <g fill="#9ee0bb" shape-rendering="crispEdges">
+        <path d="M50 23h3v4h-3zm5 4h3v3h-3zm5-8h3v6h-3zM6 52h3v5H6zm6-5h3v6h-3zM76 86h3v6h-3zm6 6h3v3h-3zm5-9h3v6h-3zM130 39h3v4h-3zm6-5h3v7h-3z"/>
+      </g>
+    </pattern>
+    <radialGradient id="field-light">
+      <stop stop-color="#d7efae" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#d7efae" stop-opacity="0"/>
+    </radialGradient>
+    <g id="fence-post" shape-rendering="crispEdges">
+      <path d="M-4 8H9v5H6v2H-4Z" fill="#438a71" opacity=".65"/>
+      <path d="M-5-12H4v2h2v21H3v2h-7v-2h-3v-21h2Z" fill="#456475"/>
+      <path d="M-4-8H3V8h-7Z" fill="#b1c7c9"/>
+      <path d="M-4-10H2v2h1v3h-7Z" fill="#f1f4dd"/>
+      <path d="M1-5h2v13H1Z" fill="#7a99a5"/>
+    </g>
+    <g id="tree-base" transform="scale(2)" shape-rendering="crispEdges">
+      <path d="M-10 9h2V8H8v2h3v4H9v2H-8v-2h-3v-4h1Z" fill="#409973" opacity=".65"/>
+      <path d="M-3 5h6v8H2v1h-4v-1h-1Z" fill="#4b4935"/>
+      <path d="M-1 7h2v5h-2Z" fill="#b29361"/>
+    </g>
+    <g id="fir-canopy" transform="scale(2)" shape-rendering="crispEdges">
+      <path d="M-3-12h5v2h2v3h2v3h2v3h2v4h1v3H8v3H4v2h-8V9h-4V7h-3V3h2V0h2v-4h2v-4h2Z" fill="var(--foliage-outline, #286949)"/>
+      <path d="M-3-10h4v2h2v3h2v3h2v3h2v4H6v2H2v2h-5V7h-4V5h-2V2h2v-4h2v-4h2Z" fill="var(--foliage-shade, #4b9650)"/>
+      <path d="M-3-10h4v3h2v3h2v3h2v3H4v2H1v1h-4V4h-4V2h2v-4h2Z" fill="var(--foliage-leaf, #79ba61)"/>
+      <path d="M-2-10h2v3h2v3h2v3H1v2h-4V0h-2v-2h1v-4h2Z" fill="var(--foliage-light, #b3dc79)"/>
+      <path d="M-2-9h1v4h-2v2h-1v-3h2ZM4 3h2v1H4ZM-6 4h2v1h-2ZM1 6h2v1H1Z" fill="var(--foliage-glint, #c7e792)"/>
+      <path d="M4-4h1v2H4ZM7 3h2v2H7ZM-8 5h2v1h-2ZM-2 8h2v1h-2Z" fill="var(--foliage-detail, #347e4c)"/>
+    </g>
+    <g id="broadleaf-canopy" transform="scale(2)" shape-rendering="crispEdges">
+      <path d="M-5-11h7v1h4v2h3v3h2v4h1v5h-2v3H7v2H3v2h-8V9h-4V7h-2V3h-1v-5h2v-4h2v-3h3Z" fill="var(--foliage-outline, #28674c)"/>
+      <path d="M-5-9h7v1h4v2h2v3h2v7H8v2H4v2h-8V7h-3V5h-3v-6h2v-4h3Z" fill="var(--foliage-shade, #4d9a60)"/>
+      <path d="M-4-9h5v2h4v2h2v3H5v3H2v2h-5V2h-4V0h-2v-2h2v-4h3Z" fill="var(--foliage-leaf, #84c779)"/>
+      <path d="M-3-8h4v1h2v2h2v2H2v2h-4v-1h-4v-3h3Z" fill="var(--foliage-light, #b4df89)"/>
+      <path d="M-4-5h2v-2h2v1h-1v3h-3ZM-7 1h2v2h-2ZM2 1h3v1H2Z" fill="var(--foliage-glint, #d0eb9b)"/>
+      <path d="M6-2h2v3H6ZM5 4h3v2H5ZM-8 4h3v1h-3ZM-2 6h4v2h-4Z" fill="var(--foliage-detail, #397e55)"/>
+    </g>
+    <style>
+      .canopy { animation: sway 6s var(--wind-delay, 0s) steps(1, end) infinite; }
+      .square-corner {
+        --foliage-outline: #143b2d;
+        --foliage-shade: #235338;
+        --foliage-leaf: #367346;
+        --foliage-light: #528a52;
+        --foliage-glint: #75a764;
+        --foliage-detail: #1c4833;
+      }
+      @keyframes sway {
+        0%, 100% { transform: translateX(0); }
+        24%, 55% { transform: translateX(2px); }
+        42%, 89% { transform: translateX(0); }
+        72% { transform: translateX(-2px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .canopy { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g mask="url(#edge)">
+    <rect width="1040" height="480" fill="url(#grass-tile)"/>
+    <ellipse cx="520" cy="218" rx="420" ry="228" fill="url(#field-light)"/>
+    <rect x="355" y="75" width="330" height="330" fill="#ddf1b9" fill-opacity=".10" stroke="#498f72" stroke-width="2" stroke-opacity=".55"/>
+    <path d="M421 75V405M487 75V405M553 75V405M619 75V405M355 141H685M355 207H685M355 273H685M355 339H685" fill="none" stroke="#498f72" stroke-opacity=".38"/>
+
+    <g shape-rendering="crispEdges">
+      <g fill="none">
+        <path d="M490 418H332V66H716V418H550" stroke="#438a71" stroke-width="12" opacity=".55"/>
+        <path d="M490 413H328V61H712V413H550" stroke="#456475" stroke-width="10"/>
+        <path d="M490 411H326V59H710V411H550" stroke="#b1c7c9" stroke-width="3"/>
+      </g>
+      <use href="#fence-post" x="328" y="61"/>
+      <use href="#fence-post" x="392" y="61"/>
+      <use href="#fence-post" x="456" y="61"/>
+      <use href="#fence-post" x="520" y="61"/>
+      <use href="#fence-post" x="584" y="61"/>
+      <use href="#fence-post" x="648" y="61"/>
+      <use href="#fence-post" x="712" y="61"/>
+      <use href="#fence-post" x="328" y="119"/>
+      <use href="#fence-post" x="712" y="119"/>
+      <use href="#fence-post" x="328" y="177"/>
+      <use href="#fence-post" x="712" y="177"/>
+      <use href="#fence-post" x="328" y="237"/>
+      <use href="#fence-post" x="712" y="237"/>
+      <use href="#fence-post" x="328" y="297"/>
+      <use href="#fence-post" x="712" y="297"/>
+      <use href="#fence-post" x="328" y="355"/>
+      <use href="#fence-post" x="712" y="355"/>
+      <use href="#fence-post" x="328" y="413"/>
+      <use href="#fence-post" x="382" y="413"/>
+      <use href="#fence-post" x="436" y="413"/>
+      <use href="#fence-post" x="490" y="413"/>
+      <use href="#fence-post" x="550" y="413"/>
+      <use href="#fence-post" x="604" y="413"/>
+      <use href="#fence-post" x="658" y="413"/>
+      <use href="#fence-post" x="712" y="413"/>
+    </g>
+
+    <!-- #.### -->
+    <g transform="translate(388 108)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy"/>
+    </g>
+    <g transform="translate(520 108)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#fir-canopy" style="--wind-delay: -.4s"/>
+    </g>
+    <g transform="translate(586 108)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -.6s"/>
+    </g>
+    <g transform="translate(652 108)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#fir-canopy" style="--wind-delay: -.8s"/>
+    </g>
+    <!-- .##.# -->
+    <g transform="translate(454 174)">
+      <use href="#tree-base"/>
+      <use class="canopy square-corner" href="#fir-canopy" style="--wind-delay: -.3s"/>
+    </g>
+    <g transform="translate(520 174)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -.5s"/>
+    </g>
+    <g transform="translate(652 174)">
+      <use href="#tree-base"/>
+      <use class="canopy square-corner" href="#broadleaf-canopy" style="--wind-delay: -.9s"/>
+    </g>
+    <!-- ##.## -->
+    <g transform="translate(388 240)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#fir-canopy" style="--wind-delay: -.2s"/>
+    </g>
+    <g transform="translate(454 240)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -.4s"/>
+    </g>
+    <g transform="translate(586 240)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#fir-canopy" style="--wind-delay: -.8s"/>
+    </g>
+    <g transform="translate(652 240)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -1s"/>
+    </g>
+    <!-- .#.#. -->
+    <g transform="translate(454 306)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -.5s"/>
+    </g>
+    <g transform="translate(586 306)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#fir-canopy" style="--wind-delay: -.9s"/>
+    </g>
+    <!-- .##.# -->
+    <g transform="translate(454 372)">
+      <use href="#tree-base"/>
+      <use class="canopy square-corner" href="#fir-canopy" style="--wind-delay: -.6s"/>
+    </g>
+    <g transform="translate(520 372)">
+      <use href="#tree-base"/>
+      <use class="canopy" href="#broadleaf-canopy" style="--wind-delay: -.8s"/>
+    </g>
+    <g transform="translate(652 372)">
+      <use href="#tree-base"/>
+      <use class="canopy square-corner" href="#fir-canopy" style="--wind-delay: -1.2s"/>
+    </g>
+  </g>
+</svg>
