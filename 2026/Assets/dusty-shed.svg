@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title description">
   <title id="title">Day 1 — Dusty Shed</title>
-  <desc id="description">A Christmas train waits beside six stacks of labeled crates. The example counts are 57 with six crates, 43 with five, 76 with four, 78 with three, 45 with two, and 55 with one. Amber highlights the three most common IDs, then blue highlights the three least common.</desc>
+  <desc id="description">A Christmas train puffs pixelated smoke between two station platforms holding six stacks of labeled crates. The example counts are 57 with six crates, 43 with five, 76 with four, 78 with three, 45 with two, and 55 with one. Amber highlights the three most common IDs, then blue highlights the three least common.</desc>
   <defs>
     <filter id="feather" x="-15%" y="-25%" width="130%" height="150%">
       <feGaussianBlur stdDeviation="16"/>
@@ -8,25 +8,36 @@
     <mask id="edge" maskUnits="userSpaceOnUse" x="0" y="0" width="1040" height="480">
       <rect x="45" y="44" width="950" height="392" rx="66" fill="white" filter="url(#feather)"/>
     </mask>
-    <pattern id="planks" width="184" height="54" patternUnits="userSpaceOnUse">
-      <rect width="184" height="54" fill="#68544d"/>
-      <path d="M0 27h184v27H0Z" fill="#725b50"/>
-      <path d="M0 0h184v2H0Zm0 27h184v2H0Zm61 2h2v25h-2ZM133 2h2v25h-2Z" fill="#50443f"/>
-      <path d="M13 10h45v1H13zm66 7h31v1H79zm69-8h19v1h-19zM22 37h22v1H22zm48 7h44v1H70zm63-8h39v1h-39Z" fill="#967969" opacity=".36"/>
+    <pattern id="pavers" width="160" height="56" patternUnits="userSpaceOnUse">
+      <rect width="160" height="56" fill="#817d75"/>
+      <path d="M0 28h160v28H0Z" fill="#87837b"/>
+      <path d="M0 0h160v2H0Zm0 28h160v2H0Zm52 30h2v26h-2ZM122 2h2v26h-2Z" fill="#736f69"/>
+      <path d="M12 12h22v1H12zm60 8h30v1H72zm61-11h14v1h-14zM23 39h15v1H23zm42 8h27v1H65zm62-8h22v1h-22Z" fill="#a19b90" opacity=".55"/>
     </pattern>
+    <pattern id="tactile-paving" width="6" height="14" patternUnits="userSpaceOnUse">
+      <rect width="6" height="14" fill="#d6ac6c"/>
+      <path d="M2 3h2v3H2zm0 7h2v2H2Z" fill="#ae854e"/>
+    </pattern>
+    <g id="platform" shape-rendering="crispEdges">
+      <path d="M0 52h385v376H0Z" fill="#454342"/>
+      <path d="M3 53h378v365H3Z" fill="url(#pavers)"/>
+      <path d="M3 53h378v4H3ZM3 414h378v4H3Z" fill="#9e998e"/>
+      <path d="M363 60h9v351h-9Z" fill="url(#tactile-paving)"/>
+      <path d="M376 56h5v361h-5Z" fill="#c3bca9"/>
+      <path d="M381 53h4v365h-4Z" fill="#605c56"/>
+    </g>
+    <g id="bench" shape-rendering="crispEdges">
+      <path d="M-54 6h108v9H-54Z" fill="#57534e" opacity=".75"/>
+      <path d="M-51-9H51V9H-51Z" fill="#493934"/>
+      <path d="M-47-8h94v5h-94zm0 8h94v5h-94Z" fill="#a17c5e"/>
+      <path d="M-51-11H51v3H-51Z" fill="#c39c72"/>
+      <path d="M-48 5h5v5h-5zm91 0h5v5h-5Z" fill="#4d4945"/>
+    </g>
     <pattern id="sleepers" x="153" width="116" height="27" patternUnits="userSpaceOnUse">
       <path d="M6 6h104v13H6Z" fill="#403936"/>
       <path d="M8 7h100v3H8Z" fill="#735446"/>
       <path d="M24 9h6v5h-6zm62 0h6v5h-6Z" fill="#a39b8a"/>
     </pattern>
-    <radialGradient id="room-shadow" cx="52%" cy="48%" r="68%">
-      <stop offset=".32" stop-color="#2e272a" stop-opacity="0"/>
-      <stop offset="1" stop-color="#2e272a" stop-opacity=".65"/>
-    </radialGradient>
-    <linearGradient id="door-light" x1="1" y1="1" x2="0" y2="0">
-      <stop stop-color="#f8c77d" stop-opacity=".49"/>
-      <stop offset="1" stop-color="#f8c77d" stop-opacity="0"/>
-    </linearGradient>
     <g id="crate" shape-rendering="crispEdges">
       <path d="M-34-18h68v3h4v25h-4v7h-68v-7h-4v-25h4Z" fill="#4f342b"/>
       <path d="M-33-15h66v18h-66Z" fill="#ba8756"/>
@@ -45,12 +56,18 @@
       <path d="M-42-15h-7v8M42-15h7v8M-49 8v8h7M49 8v8h-7" stroke="#332b2c" stroke-width="5"/>
       <path d="M-42-15h-7v8M42-15h7v8M-49 8v8h7M49 8v8h-7" stroke="currentColor" stroke-width="2.5"/>
     </g>
+    <g id="smoke-puff" shape-rendering="crispEdges">
+      <path d="M-9-4h4v-4h9v2h5v4h4v6H9v4H-3V6h-6V3h-4v-5h4Z" fill="#827e7c"/>
+      <path d="M-8-4h5v-4h7v2h5v4h2v4H5v3h-8V3h-6V1h-2v-3h3Z" fill="#b3aeaa"/>
+      <path d="M-3-6h7v2h3v2h-7v2h-5v-4h2Z" fill="#d4cec5"/>
+    </g>
     <style>
       .inventory { font: bold 18px ui-monospace, monospace; text-anchor: middle; fill: #362b28; }
       .most { color: #ffd18a; animation: amber 10s ease-in-out infinite; }
       .least { color: #b9e7ef; animation: blue 10s ease-in-out infinite; }
-      .dust { animation: dust 8s ease-in-out infinite alternate; }
-      .dust-late { animation-delay: -4s; }
+      .smoke-puff { opacity: 0; animation: smoke 3.6s steps(7, end) infinite; }
+      .smoke-middle { animation-delay: -1.2s; }
+      .smoke-high { animation-delay: -2.4s; }
       @keyframes amber {
         0%, 42%, 100% { opacity: .94; }
         54%, 87% { opacity: .08; }
@@ -59,31 +76,28 @@
         0%, 42%, 100% { opacity: .08; }
         54%, 87% { opacity: .94; }
       }
-      @keyframes dust {
-        to { transform: translate(-25px, -15px); opacity: .28; }
+      @keyframes smoke {
+        0% { transform: translate(0, 0) scale(.55); opacity: 0; }
+        12% { transform: translate(5px, -9px) scale(.88); opacity: .94; }
+        55% { transform: translate(30px, -27px) scale(1.75); opacity: .77; }
+        100% { transform: translate(79px, -48px) scale(2.65); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .most, .least, .dust { animation: none; }
+        .most, .least, .smoke-puff { animation: none; }
       }
     </style>
   </defs>
 
   <g mask="url(#edge)">
-    <rect width="1040" height="480" fill="url(#planks)"/>
-    <rect width="1040" height="480" fill="url(#room-shadow)"/>
-    <path d="M62 61h917v30H62ZM62 393h752v19H62Zm868 0h54v19h-54Z" fill="#423739"/>
-    <path d="M79 62h886v5H79Zm0 332h732v4H79Zm853 0h45v4h-45Z" fill="#92745a" opacity=".55"/>
-    <path d="M68 92v302m904-302v302" stroke="#4b3d3d" stroke-width="14"/>
-    <path d="M842 409h85l-35-237-211 39Z" fill="url(#door-light)"/>
-    <path d="M814 393h20v23h-20zm106 0h15v23h-15Z" fill="#3c3134"/>
-    <path d="M835 402h85v6h-85Z" fill="#d4a46b" opacity=".7"/>
+    <rect width="1040" height="480" fill="#514d49"/>
+    <use href="#platform" transform="translate(64 0)"/>
+    <use href="#platform" transform="translate(976 0) scale(-1 1)"/>
+    <use href="#bench" x="208" y="111"/>
+    <use href="#bench" x="832" y="111"/>
+    <path d="M75 94h18v18H75zm872 0h18v18h-18Z" fill="#656259"/>
+    <path d="M77 95h14v4H77zm872 0h14v4h-14Z" fill="#a49c8a"/>
 
-    <g fill="none" stroke="#b9a49a" stroke-opacity=".43" stroke-width="1.2">
-      <path d="M80 93h63m-63 0v65m0-65 47 48m-47-48 61 24m-61-24 22 63m-22-47 11-2 10-4 3-10m-24 32 18-4 15-7 7-21m-40 48 23-5 22-10 11-33"/>
-      <path d="M967 96h-64m64 0v57m0-57-46 43m46-43-62 24m62-24-22 53m22-40-10-2-12-4-4-7m26 27-17-3-17-7-10-17m44 41-21-3-20-10-16-28"/>
-    </g>
-
-    <g shape-rendering="crispEdges">
+    <g transform="translate(309 0)" shape-rendering="crispEdges">
       <rect x="153" width="116" height="480" fill="#3f3b39"/>
       <rect x="153" width="116" height="480" fill="url(#sleepers)"/>
       <path d="M177 0h9v480h-9Zm59 0h9v480h-9Z" fill="#49474a"/>
@@ -116,11 +130,13 @@
       </g>
     </g>
 
-    <path d="M313 161h613v203H313Z" fill="#51443f" opacity=".32"/>
-    <path d="M318 169h602v188H318Z" fill="none" stroke="#bb9a75" stroke-opacity=".34" stroke-width="2" stroke-dasharray="7 6"/>
-    <path d="M328 325h582" stroke="#322e30" stroke-opacity=".5" stroke-width="2"/>
+    <g transform="translate(520 134)">
+      <use class="smoke-puff smoke-high" href="#smoke-puff"/>
+      <use class="smoke-puff smoke-middle" href="#smoke-puff"/>
+      <use class="smoke-puff" href="#smoke-puff"/>
+    </g>
 
-    <g data-id="57" transform="translate(371 307)">
+    <g data-id="57" transform="translate(147 307)">
       <use href="#crate"/>
       <use href="#crate" x="-1" y="-18"/>
       <use href="#crate" x="1" y="-36"/>
@@ -134,7 +150,7 @@
         <path d="M-25-109h50" stroke="currentColor" stroke-width="2"/>
       </g>
     </g>
-    <g data-id="43" transform="translate(470 307)">
+    <g data-id="43" transform="translate(260 307)">
       <use href="#crate"/>
       <use href="#crate" x="1" y="-18"/>
       <use href="#crate" x="-1" y="-36"/>
@@ -147,7 +163,7 @@
         <path d="M-25-91h50" stroke="currentColor" stroke-width="2"/>
       </g>
     </g>
-    <g data-id="76" transform="translate(569 307)">
+    <g data-id="76" transform="translate(373 307)">
       <use href="#crate"/>
       <use href="#crate" x="-1" y="-18"/>
       <use href="#crate" x="1" y="-36"/>
@@ -159,7 +175,7 @@
         <path d="M-25-73h50" stroke="currentColor" stroke-width="2"/>
       </g>
     </g>
-    <g data-id="78" transform="translate(668 307)">
+    <g data-id="78" transform="translate(667 307)">
       <use href="#crate"/>
       <use href="#crate" x="1" y="-18"/>
       <use href="#crate" y="-36"/>
@@ -170,7 +186,7 @@
         <path d="M-25-55h50" stroke="currentColor" stroke-width="2"/>
       </g>
     </g>
-    <g data-id="45" transform="translate(767 307)">
+    <g data-id="45" transform="translate(780 307)">
       <use href="#crate"/>
       <use href="#crate" y="-18"/>
       <use href="#label" y="38"/>
@@ -180,7 +196,7 @@
         <path d="M-25-37h50" stroke="currentColor" stroke-width="2"/>
       </g>
     </g>
-    <g data-id="55" transform="translate(866 307)">
+    <g data-id="55" transform="translate(893 307)">
       <use href="#crate"/>
       <use href="#label" y="38"/>
       <text class="inventory" y="44">55</text>
@@ -190,21 +206,5 @@
       </g>
     </g>
 
-    <g fill="#f4cf9b">
-      <g class="dust" opacity=".65">
-        <rect x="874" y="366" width="2" height="3"/>
-        <rect x="893" y="382" width="3" height="2"/>
-        <rect x="852" y="376" width="2" height="2"/>
-        <rect x="914" y="322" width="2" height="2"/>
-        <rect x="858" y="266" width="3" height="2"/>
-      </g>
-      <g class="dust dust-late" opacity=".48">
-        <rect x="875" y="281" width="3" height="2"/>
-        <rect x="905" y="349" width="2" height="2"/>
-        <rect x="829" y="284" width="2" height="2"/>
-        <rect x="826" y="369" width="2" height="2"/>
-        <rect x="895" y="246" width="2" height="2"/>
-      </g>
-    </g>
   </g>
 </svg>
