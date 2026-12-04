@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title description">
+  <title id="title">Day 4 — Perilous Pier</title>
+  <desc id="description">A dock-level camera travels between three shipping containers, scanning one eight-bar barcode on each against a softly blurred harbor. Question marks resolve to color letters. The completed barcodes are ORYVBORY, GBRGBRGB, and YVBOYVBO, with the shortest repeats ORYVB, GBR, and YVBO glowing in turn.</desc>
+  <defs>
+    <filter id="feather" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <mask id="edge" maskUnits="userSpaceOnUse" x="0" y="0" width="1040" height="480">
+      <rect x="45" y="44" width="950" height="392" rx="66" fill="white" filter="url(#feather)"/>
+    </mask>
+    <pattern id="grass" width="216" height="120" patternUnits="userSpaceOnUse">
+      <rect width="216" height="120" fill="#81c6a1"/>
+      <path d="M18 20h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3zM93 42h4v5h-4zm7 5h3v3h-3zm7-8h3v6h-3zM160 22h3v5h-3zm6 5h3v3h-3zm5-9h3v7h-3zM190 85h3v6h-3zm6 5h3v3h-3zm5-7h3v5h-3zM47 96h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3z" fill="#58ae88"/>
+      <path d="M60 20h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3zM131 79h3v5h-3zm6 5h3v3h-3zm5-8h3v6h-3zM10 71h3v5h-3zm6-5h3v6h-3z" fill="#a0d6ae"/>
+    </pattern>
+    <g id="bar" shape-rendering="crispEdges">
+      <rect width="90" height="258" fill="currentColor"/>
+      <path d="M0 0h90v4H0Z" fill="#fff" opacity=".21"/>
+      <path d="M0 254h90v4H0Z" fill="#26343c" opacity=".21"/>
+      <path d="M12 12h1v44h-1zm60 29h1v66h-1zM23 128h1v55h-1zm34 60h1v49h-1zM19 216h1v20h-1Z" fill="#fff" opacity=".1"/>
+    </g>
+    <g id="unknown-bar" color="#9ca8ad">
+      <use href="#bar"/>
+      <text class="barcode-letter" x="45" y="145">?</text>
+    </g>
+    <g id="orange-bar" color="#d58346">
+      <use href="#bar"/>
+      <text class="barcode-letter" x="45" y="145">O</text>
+    </g>
+    <g id="red-bar" color="#b84f58">
+      <use href="#bar"/>
+      <text class="barcode-letter light-letter" x="45" y="145">R</text>
+    </g>
+    <g id="yellow-bar" color="#d8ae3b">
+      <use href="#bar"/>
+      <text class="barcode-letter" x="45" y="145">Y</text>
+    </g>
+    <g id="green-bar" color="#549260">
+      <use href="#bar"/>
+      <text class="barcode-letter light-letter" x="45" y="145">G</text>
+    </g>
+    <g id="blue-bar" color="#548ca9">
+      <use href="#bar"/>
+      <text class="barcode-letter light-letter" x="45" y="145">B</text>
+    </g>
+    <g id="violet-bar" color="#8167aa">
+      <use href="#bar"/>
+      <text class="barcode-letter light-letter" x="45" y="145">V</text>
+    </g>
+    <path id="letter-flecks" d="M1 1h1v1H1zm4 2h2v1H5zM2 6h1v2H2zm4 2h1v1H6Z"/>
+    <pattern id="dark-ink" width="8" height="10" patternUnits="userSpaceOnUse">
+      <rect width="8" height="10" fill="#292831"/>
+      <use href="#letter-flecks" fill="#817465" opacity=".55"/>
+    </pattern>
+    <pattern id="light-ink" width="8" height="10" patternUnits="userSpaceOnUse">
+      <rect width="8" height="10" fill="#fff9ed"/>
+      <use href="#letter-flecks" fill="#938579" opacity=".45"/>
+    </pattern>
+    <filter id="repeat-aura" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <linearGradient id="harbor-sky" x2="0" y2="1">
+      <stop stop-color="#a4c7ca"/><stop offset="1" stop-color="#e3dcc2"/>
+    </linearGradient>
+    <pattern id="steel-ribs" width="28" height="20" patternUnits="userSpaceOnUse">
+      <rect width="28" height="20" fill="#567984"/>
+      <path d="M2 0h4v20H2Z" fill="#809ca1"/>
+      <path d="M6 0h10v20H6Z" fill="#658792"/>
+      <path d="M16 0h4v20h-4Z" fill="#425e68"/>
+    </pattern>
+    <g id="harbor-crane" fill="none" stroke="currentColor">
+      <path d="M0 0V-133L-64-64H51M8 0V-113L48-64" stroke-width="6"/>
+      <path d="M2-118l31 52H-43Zm-52 54v28" stroke-width="2"/>
+    </g>
+    <filter id="distance-blur" x="-5%" y="-8%" width="110%" height="116%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <g id="distant-harbor" filter="url(#distance-blur)">
+      <rect x="-180" width="1400" height="480" fill="url(#harbor-sky)"/>
+      <g fill="#7e9996">
+        <path d="M-180 274h97v-18h56v12h69v-27h60v31h81v-14h75v25h190v-24h76v15h103v-28h78v29h83v-15h109v12h92v-18h82v21h149v57H-180Z"/>
+      </g>
+      <g color="#769392">
+        <use href="#harbor-crane" transform="translate(111 280) scale(1.25)"/>
+        <use href="#harbor-crane" transform="translate(952 280) scale(-1.05 1.05)"/>
+      </g>
+      <path d="M-180 285h1400v195H-180Z" fill="#739b9e"/>
+      <path d="M-180 285h1400v4H-180Zm155 29h98v2h-98zm940-12h114v2H915ZM15 461h100v2H15zm749-10h113v2H764Z" fill="#b8cebf"/>
+    </g>
+    <pattern id="pier-span" width="320" height="111" patternUnits="userSpaceOnUse" y="369">
+      <rect width="320" height="15" fill="url(#grass)"/>
+      <path d="M0 14h320v14H0Z" fill="#a38c73"/>
+      <path d="M0 28h320v23H0Z" fill="#705e51"/>
+      <path d="M0 48h320v5H0Zm94 5h17v64H94Z" fill="#514c47"/>
+      <path d="M0 30h320v3H0Zm98 24h4v57h-4Z" fill="#998471"/>
+    </pattern>
+    <g id="container-side" shape-rendering="crispEdges">
+      <path d="M131 126h778v258H131Z" fill="#354e59"/>
+      <path d="M143 137h754v232H143Z" fill="url(#steel-ribs)"/>
+      <path d="M132 125h776v7H132Zm1 244h774v5H133Z" fill="#9aadab"/>
+      <path d="M132 375h776v7H132Z" fill="#415d66"/>
+      <path d="M909 126l32 10v239l-32 9Z" fill="#405d65"/>
+      <path d="M914 139l21 6v217l-21 6Z" fill="#53717a"/>
+      <path d="M919 143h3v216h-3Zm9 3h3v210h-3Z" fill="#9ca8a1"/>
+      <path d="M916 201h9v5h-9Zm9 80h8v5h-8Z" fill="#344e59"/>
+      <path d="M132 126h16v13h-16zm760 0h16v13h-16zM132 369h16v14h-16zm760 0h16v14h-16Z" fill="#aeb3a7"/>
+      <path d="M136 130h7v5h-7zm760 0h7v5h-7zM136 373h7v6h-7zm760 0h7v6h-7Z" fill="#52646a"/>
+      <path d="M166 135h27v3h-27v8h-3v-11zm385 0h16v2h-16zm285 15h4v16h-4zm-651 197h20v3h-20zm609 27h33v3h-33Z" fill="#bd8a66" opacity=".73"/>
+    </g>
+    <style>
+      .sequence { --cycle: 8s; --playlist: 24s; }
+      .camera { animation: scan var(--cycle) ease-in-out infinite; }
+      .pier { animation: travel var(--playlist) ease-in-out infinite; }
+      .run { transform: translateX(var(--position, 0px)); }
+      .barcode-letter {
+        fill: url(#dark-ink);
+        text-anchor: middle;
+        font: 700 48px ui-monospace, monospace;
+      }
+      .light-letter { fill: url(#light-ink); }
+      .fill { opacity: 0; animation: var(--phase) var(--playlist) step-end infinite; }
+      .repeat {
+        opacity: 0;
+        animation: highlight var(--playlist) ease-in-out infinite;
+        filter: url(#repeat-aura);
+        fill: #fff1b7;
+        fill-opacity: .11;
+        stroke: #fff1b7;
+        stroke-width: 17;
+        stroke-opacity: .92;
+      }
+      .fill, .repeat { animation-delay: var(--start, 0s); }
+      /* Seven seconds at each container, then one second to roll to its neighbor. */
+      @keyframes travel {
+        0%, 29.1667% { transform: translateX(0); }
+        33.3333%, 62.5% { transform: translateX(-960px); }
+        66.6667%, 95.8333% { transform: translateX(-1920px); }
+        100% { transform: translateX(-2880px); }
+      }
+      @keyframes scan {
+        0%, 16.3%, 61.9%, 100% { transform: translate(0, 0) scale(1); }
+        23.1%, 28.7% { transform: translate(-102px, -167px) scale(1.60); }
+        35%, 40.7% { transform: translate(-312px, -167px) scale(1.60); }
+        46.3%, 54.3% { transform: translate(-522px, -167px) scale(1.60); }
+      }
+      @keyframes reveal-left { 0%, 34%, 100% { opacity: 0; } 8.1% { opacity: 1; } }
+      @keyframes reveal-left-late { 0%, 34%, 100% { opacity: 0; } 9% { opacity: 1; } }
+      @keyframes reveal-middle { 0%, 34%, 100% { opacity: 0; } 12.7% { opacity: 1; } }
+      @keyframes reveal-right { 0%, 34%, 100% { opacity: 0; } 16% { opacity: 1; } }
+      @keyframes reveal-right-late { 0%, 34%, 100% { opacity: 0; } 17.1% { opacity: 1; } }
+      @keyframes highlight {
+        0%, 20.6%, 34%, 100% { opacity: 0; }
+        21.3%, 33.3% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .camera, .pier, .fill, .repeat { animation: none; }
+        .fill, .repeat { opacity: 1; }
+        .run { transform: translate(343.2px, var(--still-y)) scale(.34); }
+        .loop-copy { display: none; }
+      }
+    </style>
+  </defs>
+
+  <g class="sequence" mask="url(#edge)">
+    <g class="camera">
+      <use href="#distant-harbor"/>
+      <g class="pier">
+        <rect x="-180" y="369" width="4160" height="111" fill="url(#pier-span)"/>
+        <g class="run" id="first-run" style="--position: 0px; --start: 0s; --still-y: 76.9px">
+          <use href="#container-side"/>
+          <g transform="translate(217.6 147) scale(.84)">
+            <!-- O??V???Y -->
+            <use href="#orange-bar" x="0"/>
+            <use href="#unknown-bar" x="90"/>
+            <use class="fill" href="#red-bar" x="90" style="--phase: reveal-left"/>
+            <use href="#unknown-bar" x="180"/>
+            <use class="fill" href="#yellow-bar" x="180" style="--phase: reveal-left-late"/>
+            <use href="#violet-bar" x="270"/>
+            <use href="#unknown-bar" x="360"/>
+            <use class="fill" href="#blue-bar" x="360" style="--phase: reveal-middle"/>
+            <use href="#unknown-bar" x="450"/>
+            <use class="fill" href="#orange-bar" x="450" style="--phase: reveal-right"/>
+            <use href="#unknown-bar" x="540"/>
+            <use class="fill" href="#red-bar" x="540" style="--phase: reveal-right-late"/>
+            <use href="#yellow-bar" x="630"/>
+            <rect class="repeat" width="450" height="258"/>
+          </g>
+        </g>
+        <g class="run" style="--position: 960px; --start: 8s; --still-y: 164.6px">
+          <use href="#container-side" style="filter: hue-rotate(148deg)"/>
+          <g transform="translate(217.6 147) scale(.84)">
+            <!-- G?RG?R?B -->
+            <use href="#green-bar" x="0"/>
+            <use href="#unknown-bar" x="90"/>
+            <use class="fill" href="#blue-bar" x="90" style="--phase: reveal-left"/>
+            <use href="#red-bar" x="180"/>
+            <use href="#green-bar" x="270"/>
+            <use href="#unknown-bar" x="360"/>
+            <use class="fill" href="#blue-bar" x="360" style="--phase: reveal-middle"/>
+            <use href="#red-bar" x="450"/>
+            <use href="#unknown-bar" x="540"/>
+            <use class="fill" href="#green-bar" x="540" style="--phase: reveal-right-late"/>
+            <use href="#blue-bar" x="630"/>
+            <rect class="repeat" width="270" height="258"/>
+          </g>
+        </g>
+        <g class="run" style="--position: 1920px; --start: 16s; --still-y: 252.3px">
+          <use href="#container-side" style="filter: hue-rotate(-62deg)"/>
+          <g transform="translate(217.6 147) scale(.84)">
+            <!-- ?VB?Y?BO -->
+            <use href="#unknown-bar" x="0"/>
+            <use class="fill" href="#yellow-bar" x="0" style="--phase: reveal-left"/>
+            <use href="#violet-bar" x="90"/>
+            <use href="#blue-bar" x="180"/>
+            <use href="#unknown-bar" x="270"/>
+            <use class="fill" href="#orange-bar" x="270" style="--phase: reveal-middle"/>
+            <use href="#yellow-bar" x="360"/>
+            <use href="#unknown-bar" x="450"/>
+            <use class="fill" href="#violet-bar" x="450" style="--phase: reveal-right"/>
+            <use href="#blue-bar" x="540"/>
+            <use href="#orange-bar" x="630"/>
+            <rect class="repeat" width="360" height="258"/>
+          </g>
+        </g>
+        <!-- The return trip arrives at the first input before the timeline wraps. -->
+        <use class="loop-copy" href="#first-run" x="2880"/>
+      </g>
+    </g>
+  </g>
+</svg>
